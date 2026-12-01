@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="claude:viewport-fit-sides" content="cover">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&family=DM+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css"><title>Roopen Electricals</title></head><body><div class="bar"><a class="back" href="index.html">← BACK</a><span class="tag">FORWARD-DEPLOYED ENGINEER</span><span></span></div>
+<main class="case"><h1 class="dt">Roopen Electricals</h1><p class="role">Ongoing</p>
+<div class="hero" id="hero"><img src="roopen.jpg" alt="" onerror="this.parentNode.classList.add('empty')"><span>R</span></div>
+<p class="lede">Digitizing the books, one module at a time.</p>
+<p class="intro">A full-stack inventory and billing system for a business that ran on paper. The hard part was deciding how to split it into modules that can each be upgraded without touching the others.</p>
+<section><h2>THREE MODULES</h2><div class="feat"><div><b>SOR → BOQ</b><p>Automated rate-wise price matching, replacing a manual and error-prone process.</p></div><div><b>Inventory</b><p>Bookkeeping for incoming stock.</p></div><div><b>Challan</b><p>Tracking and bookkeeping for outgoing stock.</p></div></div></section>
+<section><h2>BUILT FOR THE SHOP FLOOR</h2><div class="feat"><div><b>Works offline</b><p>Neon PostgreSQL online for multi-device access, SQLite locally for backup and offline use.</p></div><div><b>Light and desktop-first</b><p>Runs on ordinary desktops and laptops.</p></div><div><b>Clear for non-technical staff</b><p>No training needed to find your way around.</p></div><div><b>Data you can trust</b><p>Data integrity and smooth flow between modules come first.</p></div></div></section>
+<section><h2>PHASE TWO</h2><p class="intro">Financial analysis on top of the books, to support decisions and improve cash flow. From a record of what happened to a tool for what happens next.</p></section>
+<div class="gallery" id="g"></div></main>
+<script>/* add photo paths here, e.g. ["roopen-1.jpg","roopen-2.jpg"] */
+const G=[];document.getElementById("g").innerHTML=G.map(s=>/\.(mp4|webm)$/.test(s)?`<video src="${s}" controls muted playsinline></video>`:`<img src="${s}" alt="" loading="lazy">`).join("")</script></body></html>

@@ -1,0 +1,136 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Yashvi Parikh</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&family=DM+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0A0A0A;--w:#FFFFFF;--mute:#8A8A8A;--line:#262626;--hi:#555;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{background:var(--bg);scroll-behavior:smooth}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--w);font:400 18px/1.5 "Bricolage Grotesque",system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:5}
+.wrap{max-width:1100px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--w);outline-offset:4px}
+header{padding:56px 0 24px}
+h1{font-size:clamp(48px,9.5vw,128px);line-height:.95;letter-spacing:-.04em;margin:0;font-weight:700}
+.sub{margin:22px 0 0;color:var(--mute);font-size:clamp(18px,2.2vw,24px)}
+.group{font:500 13px "DM Mono",monospace;color:var(--mute);padding:28px 0 10px;scroll-margin-top:12px;letter-spacing:.02em}
+.list{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:1fr auto 40px;gap:20px;align-items:center;padding:15px 14px;border-bottom:1px solid var(--line);transition:background .15s,color .15s}
+.row b{font-size:clamp(24px,3.6vw,40px);letter-spacing:-.03em;font-weight:700;line-height:1.05;min-width:0}
+.row span{font:500 13px "DM Mono",monospace;color:var(--mute)}
+.row em{font-style:normal;font-size:26px;text-align:right}
+.row:hover,.row:focus-visible{background:var(--w);color:var(--bg);outline-offset:-2px}
+.row:hover span,.row:focus-visible span{color:var(--hi)}
+.row.soon em{font:500 12px "DM Mono",monospace}
+.loc{font:500 14px "DM Mono",monospace;display:inline-block;margin-top:6px}
+.head{display:grid;grid-template-columns:1fr auto;gap:32px;align-items:end}
+.hl{min-width:0}
+.jump{display:flex;flex-direction:column;align-items:flex-start;gap:4px;border-left:1px solid var(--line);padding-left:24px;margin-bottom:6px}
+.jump a{font:500 16px "DM Mono",monospace;color:var(--mute);padding:9px 0;transition:color .15s}
+.jump a::before{content:"→ ";opacity:0;transition:opacity .15s}
+.jump a:hover,.jump a:focus-visible{color:var(--w)}
+.jump a:hover::before,.jump a:focus-visible::before{opacity:1}
+.edu{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:baseline;padding:18px 14px;border-bottom:1px solid var(--line)}
+.edu b{font-size:clamp(20px,2.6vw,28px);letter-spacing:-.02em;font-weight:700;line-height:1.15}
+.edu b small{display:block;margin-top:4px;font:400 16px "Bricolage Grotesque",sans-serif;color:var(--mute);letter-spacing:0}
+.edu span{font:500 13px "DM Mono",monospace;color:var(--mute);white-space:nowrap}
+.soc{display:flex;gap:12px;margin-top:22px}
+.soc a{display:grid;place-items:center;width:46px;height:46px;border:1px solid var(--line);border-radius:3px;transition:background .15s,color .15s,border-color .15s}
+.soc a:hover,.soc a:focus-visible{background:var(--w);color:var(--bg);border-color:var(--w)}
+.soc svg{width:20px;height:20px}
+.soc.foot{margin:0 0 28px}
+footer{padding:56px 0 40px}
+footer .list .row b{font-size:clamp(22px,3.2vw,36px)}
+.key,.pv{display:none}
+@media (hover:hover) and (pointer:fine){
+html,body,a{cursor:none}
+.key{display:grid;place-items:center;position:fixed;left:0;top:0;width:28px;height:28px;margin:-14px 0 0 -14px;background:var(--w);color:var(--bg);font:700 15px/1 "Bricolage Grotesque",sans-serif;border-radius:3px;pointer-events:none;z-index:50;mix-blend-mode:difference;will-change:transform}
+.pv{display:block;position:fixed;left:0;top:0;width:452px;background:var(--w);border-radius:6px;padding:6px;z-index:40;pointer-events:none;opacity:0;transition:opacity .15s}
+.pv.on{opacity:1}
+.pv .media{position:relative;width:440px;height:344px;border-radius:3px;background:#EDEDED;overflow:hidden;display:grid;place-items:center;font:700 54px "Bricolage Grotesque";color:var(--bg)}
+.pv .media img{width:100%;height:100%;object-fit:cover;object-position:top;position:absolute;inset:0}
+.pv .media img.contain{object-fit:contain}
+.pv iframe{position:absolute;left:0;top:0;width:1280px;height:1000px;border:0;background:#fff;transform:scale(.34375);transform-origin:0 0}
+}
+@media (max-width:760px){.head{grid-template-columns:1fr;gap:20px}.jump{flex-direction:row;flex-wrap:wrap;border-left:0;padding-left:0;gap:6px 16px}.jump a::before{content:""}}
+@media (max-width:640px){.row{grid-template-columns:1fr 32px}.row span{display:none}header{padding-top:48px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+
+<div class="key" id="key" aria-hidden="true">₹</div>
+<div class="pv" id="pv" aria-hidden="true"><div class="media" id="pvm"></div></div>
+
+<header><div class="wrap head"><div class="hl">
+<h1>Yashvi Parikh</h1>
+<p class="sub">Product thinker. Analyst. Systems builder.<br><span class="loc">Mumbai, India</span></p>
+<nav class="soc" aria-label="Contact"><a href="mailto:yashviparikh02@gmail.com" aria-label="Email" title="yashviparikh02@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 6.5 9 7 9-7"/></svg></a><a href="https://github.com/yashviparikh" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a><a href="https://www.linkedin.com/in/yashvi-parikh02" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a></nav>
+</div><nav class="jump" aria-label="Sections"><a href="#g-exp">Experience</a><a href="#g-think">Analysis</a><a href="#g-free">Freelance</a><a href="#g-build">Passion projects</a><a href="#g-edu">Education</a></nav></div></header>
+
+<main class="wrap">
+<div class="group" id="g-exp">EXPERIENCE</div><div class="list" id="exp"></div>
+<div class="group" id="g-think">STRATEGY AND ANALYSIS</div><div class="list" id="think"></div>
+<div class="group" id="g-free">FREELANCE</div><div class="list" id="free"></div>
+<div class="group" id="g-build">PASSION PROJECTS</div><div class="list" id="build"></div>
+<div class="group" id="g-edu">EDUCATION</div><div class="list">
+<div class="edu"><b>B.Tech, Computer Engineering<small>Honours in Financial Mathematics</small></b><span>2026 – 2029</span></div>
+<div class="edu"><b>Diploma, Computer Engineering<small>Bhagubhai Mafatlal Polytechnic</small></b><span>2023 – 2026</span></div>
+</div>
+</main>
+
+<footer><div class="wrap"><div class="group" style="padding-top:0">SAY HELLO</div><div class="list" id="hi"></div></div></footer>
+
+<script>
+/* url = click target. media = hover image (photo or page 1 of a document). frame = hover iframe of one of our own pages. live = external site, iframed only off claude.ai. */
+const D={
+exp:[
+{t:"KCDH, IIT Bombay",r:"Dec 2025 – May 2026",g:"↑",url:"kcdh.html",media:"kcdh photo with logo.jpg",mediaFit:"contain"},
+{t:"Roopen Electricals",r:"Forward-deployed engineer · ongoing",g:"₹",url:"roopen.html"},
+{t:"3Folks Media",r:"Jun – Jul 2025",g:"#",url:"threefolks.html",media:"three folks completion letter.jpg",mediaFit:"contain"}],
+think:[
+{t:"Snabbit strategy research",r:"Final report",g:"%",url:"snabbit-final.html",media:"img/snabbit-final-01.jpg"},
+{t:"Snabbit rough draft",r:"Working draft",g:"≈",url:"snabbit-draft.html",media:"img/snabbit-draft-01.jpg"},
+{t:"Formula 1 industry analysis",r:"Market analysis",g:"Δ",url:"f1-analysis.html",media:"img/f1-analysis-1.jpg"}],
+free:[
+{t:"MeraDentist",r:"Clinic web app",g:"D",url:"https://meradentist.pages.dev",live:1},
+{t:"Mangystau Tours",r:"Client website",g:"M",url:"https://mangystau-india-travels.com",live:1}],
+build:[
+{t:"FinWise",r:"Learn, simulate, analyse",g:"$",url:"finwise.html",frame:"finwise.html"},
+{t:"Sidekick",r:"Chrome extension · open source",g:"+",url:"sidekick.html",frame:"sidekick.html"}],
+hi:[
+{t:"yashviparikh02@gmail.com",r:"Email",g:"@",url:"mailto:yashviparikh02@gmail.com"},
+{t:"LinkedIn",r:"Profile",g:"in",url:"https://www.linkedin.com/in/yashvi-parikh02"},
+{t:"GitHub",r:"Code",g:"{ }",url:"https://github.com/yashviparikh"}]};
+const $=id=>document.getElementById(id);
+for(const k in D){$(k).innerHTML=D[k].map((d,i)=>
+`<a class="row${d.url?"":" soon"}" ${d.url?`href="${d.url}" ${d.url.startsWith("mailto")?"":'target="_blank" rel="noopener"'}`:'role="link" aria-disabled="true" tabindex="0"'} data-k="${k}" data-i="${i}"><b>${d.t}</b><span>${d.r}</span><em>${d.url?"↗":"soon"}</em></a>`).join("")}
+const key=$("key"),pv=$("pv");
+if(matchMedia("(hover:hover) and (pointer:fine)").matches){
+const GL=["₹","$","%","Δ","Σ","↑","+","€","#","=","7","Q","∞","÷"];
+let gi=0,lx=0,ly=0,acc=0,vis=false,hov=false;
+const set=g=>{if(key.textContent!==g)key.textContent=g};
+addEventListener("pointermove",e=>{
+ const x=e.clientX,y=e.clientY;
+ key.style.transform=`translate(${x}px,${y}px)`;
+ acc+=Math.hypot(x-lx,y-ly);lx=x;ly=y;
+ if(!vis&&!hov&&acc>180){acc=0;gi=(gi+1)%GL.length;set(GL[gi])}
+ if(vis){const w=452,h=pv.offsetHeight;let px=x+54,py=y-h/2;
+  if(px+w>innerWidth-12)px=x-w-54;if(py+h>innerHeight-12)py=innerHeight-h-12;if(py<12)py=12;
+  pv.style.transform=`translate(${px}px,${py}px)`}
+});
+const onHost=!/claude/.test(location.hostname);
+const show=a=>{const d=D[a.dataset.k][a.dataset.i];hov=true;set(d.g);
+ if(!d.url||d.url.startsWith("mailto")||d.url.includes("github.com"))return;
+ /* glyph tile underneath; photo or iframe covers it. Other sites cannot be framed inside claude.ai, so live sites use a screenshot there and the real iframe on your own domain. */
+ let layer="";
+ if(d.media)layer+=`<img${d.mediaFit?` class="${d.mediaFit}"`:""} src="${d.media}" alt="" onerror="this.remove()">`;
+ if(d.frame||(d.live&&onHost))layer+=`<iframe src="${d.frame||d.url}" tabindex="-1" title=""></iframe>`;
+ $("pvm").innerHTML=d.g+layer;
+ vis=true;pv.classList.add("on")};
+const hide=()=>{hov=false;vis=false;pv.classList.remove("on");$("pvm").innerHTML=""};
+document.querySelectorAll(".row").forEach(a=>{a.addEventListener("pointerenter",()=>show(a));a.addEventListener("pointerleave",hide)});
+}
+</script>
+
+</body></html>
